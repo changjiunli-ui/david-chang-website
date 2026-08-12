@@ -1,0 +1,211 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+  background: linear-gradient(135deg, #fff7ed, #ffedd5);
+  color: #1f2937;
+  font-family: "Microsoft JhengHei", system-ui, sans-serif;
+  transition: background 220ms ease, color 220ms ease;
+}
+
+.card {
+  width: min(100%, 440px);
+  padding: 40px;
+  border: 1px solid rgba(255, 255, 255, 0.8);
+  border-radius: 24px;
+  background: rgba(255, 255, 255, 0.9);
+  box-shadow: 0 20px 50px rgba(194, 65, 12, 0.14);
+  text-align: center;
+  transition: background 220ms ease, box-shadow 220ms ease;
+}
+
+.theme-button {
+  display: block;
+  margin: 0 0 20px auto;
+  padding: 9px 14px;
+  background: #ffedd5;
+  color: #9a3412;
+  font-size: 14px;
+}
+
+.theme-button:hover {
+  background: #fed7aa;
+}
+
+.avatar {
+  width: 88px;
+  height: 88px;
+  margin: 0 auto 20px;
+  display: block;
+  border-radius: 50%;
+  background: #f97316;
+  border: 4px solid #fed7aa;
+  object-fit: cover;
+  object-position: center;
+}
+
+h1 {
+  margin: 0 0 12px;
+  font-size: 32px;
+}
+
+p {
+  margin: 0 0 24px;
+  color: #4b5563;
+  line-height: 1.7;
+}
+
+.work-photo {
+  margin: 0 0 24px;
+}
+
+.photo-button {
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  border-radius: 18px;
+  background: transparent;
+  cursor: zoom-in;
+  overflow: hidden;
+}
+
+.work-photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 18px;
+  transition: transform 180ms ease;
+}
+
+.photo-button:hover img {
+  transform: scale(1.03);
+}
+
+.work-photo figcaption {
+  margin-top: 10px;
+  color: #78716c;
+  font-size: 14px;
+}
+
+.interests {
+  margin-bottom: 28px;
+  padding: 20px 24px;
+  border-radius: 18px;
+  background: #fff7ed;
+  text-align: left;
+}
+
+.interests h2 {
+  margin: 0 0 12px;
+  color: #9a3412;
+  font-size: 19px;
+}
+
+.interests ul {
+  margin: 0;
+  padding-left: 22px;
+  color: #4b5563;
+  line-height: 1.9;
+}
+
+.interests li::marker {
+  color: #f97316;
+  font-weight: 700;
+}
+
+button {
+  border: 0;
+  border-radius: 999px;
+  padding: 13px 24px;
+  background: #f97316;
+  color: white;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 160ms ease, background 160ms ease;
+}
+
+button:hover {
+  background: #ea580c;
+  transform: translateY(-2px);
+}
+
+#message {
+  min-height: 28px;
+  margin-top: 22px;
+  color: #c2410c;
+  font-weight: 700;
+}
+
+.lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 10;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+  background: rgba(28, 25, 23, 0.88);
+}
+
+.lightbox[hidden] {
+  display: none;
+}
+
+.lightbox img {
+  max-width: min(92vw, 900px);
+  max-height: 88vh;
+  border-radius: 16px;
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.4);
+}
+
+.close-button {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border-radius: 50%;
+  background: white;
+  color: #1c1917;
+  font-size: 28px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+body.dark-mode {
+  background: linear-gradient(135deg, #292524, #431407);
+  color: #fafaf9;
+}
+
+body.dark-mode .card {
+  border-color: #57534e;
+  background: #1c1917;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.35);
+}
+
+body.dark-mode p,
+body.dark-mode .interests ul,
+body.dark-mode .work-photo figcaption {
+  color: #d6d3d1;
+}
+
+body.dark-mode .interests {
+  background: #292524;
+}
+
+body.dark-mode .interests h2 {
+  color: #fdba74;
+}
+
+body.dark-mode .theme-button {
+  background: #431407;
+  color: #fed7aa;
+}

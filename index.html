@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>我的第一個網頁</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <main class="card">
+    <button class="theme-button" id="themeButton" type="button" aria-pressed="false">🌙 深色模式</button>
+    <img class="avatar" src="profile-photo.jpg" alt="David Chang 的大頭照">
+    <h1>你好，我是 David Chang！</h1>
+    <p>我是一位食品產業工作者，目前正在學習 Vibe Coding。</p>
+    <figure class="work-photo">
+      <button class="photo-button" id="openPhoto" type="button" aria-label="放大查看投影機燈泡照片">
+        <img src="projector-lamp.jpg" alt="手上拿著 Epson 投影機燈泡模組">
+      </button>
+      <figcaption>工作中的設備紀錄：Epson 投影機燈泡模組</figcaption>
+    </figure>
+    <section class="interests">
+      <h2>我的專長／興趣</h2>
+      <ul>
+        <li>學習 AI</li>
+        <li>運動健身</li>
+        <li>學習投資與財務知識</li>
+      </ul>
+    </section>
+    <button id="welcomeButton" type="button">跟我打招呼</button>
+    <div id="message" aria-live="polite"></div>
+  </main>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="放大的設備照片" hidden>
+    <button class="close-button" id="closePhoto" type="button" aria-label="關閉放大照片">×</button>
+    <img src="projector-lamp.jpg" alt="放大的 Epson 投影機燈泡模組">
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
