@@ -144,6 +144,18 @@ button:hover {
   font-weight: 700;
 }
 
+.project-link {
+  display: inline-block;
+  margin-top: 8px;
+  color: #c2410c;
+  font-weight: 700;
+  text-underline-offset: 4px;
+}
+
+.project-link:hover {
+  color: #9a3412;
+}
+
 .lightbox {
   position: fixed;
   inset: 0;
@@ -208,4 +220,8 @@ body.dark-mode .interests h2 {
 body.dark-mode .theme-button {
   background: #431407;
   color: #fed7aa;
+}
+
+body.dark-mode .project-link {
+  color: #fdba74;
 }
